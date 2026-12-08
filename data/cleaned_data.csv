@@ -1,0 +1,44 @@
+score,age,screen_time,area_of_work_study,confidence_level,n2NH1,nS56l,XSI8I,cf1pR,Y1BPz,Fv34u,36xFu,euyGH,UftGP,g4s6q,xnP4i,WCLDa,QLG7a,fYawB,InbhA,LubHu,uvKXM,2Y9OC,J9lds,imhIl
+7,60,5,Education & Training,4,true,false,false,true,true,false,false,false,false,false,false,true,false,false,false,true,true,false,false,true
+10,61,5,Education & Training,2,false,true,true,false,false,true,false,true,false,true,false,true,false,false,true,false,true,true,false,true
+7,52,5,Other,2,true,false,true,false,true,true,true,false,false,false,true,false,false,false,true,false,false,false,false,false
+10,34,5,"Arts, Media, & Design",3,false,false,false,false,false,false,false,false,false,false,true,true,true,true,true,true,true,true,true,true
+10,26,4,Healthcare & Medicine,4,true,false,false,false,false,false,false,false,false,false,true,true,true,false,true,true,true,true,true,true
+9,47,1,Healthcare & Medicine,3,true,false,true,false,true,true,false,true,false,true,false,true,false,false,true,false,false,true,false,false
+7,18,5,"Arts, Media, & Design",3,true,false,true,true,true,false,false,false,true,false,false,true,false,false,true,false,false,false,false,false
+12,39,2,Other,4,true,false,true,false,true,false,true,false,false,false,true,true,true,false,true,true,true,false,true,true
+8,11,4,Other,4,true,false,false,false,true,false,false,true,true,false,true,true,false,false,false,false,true,true,false,false
+9,13,4,None of the above,5,false,false,true,false,true,false,true,false,false,false,true,true,true,false,false,true,true,false,true,false
+10,56,2,Healthcare & Medicine,1,false,false,false,false,false,false,true,true,false,false,true,true,true,false,true,false,true,true,true,true
+8,13,6,"Arts, Media, & Design",4,true,false,true,false,false,false,true,true,false,false,false,true,false,false,false,true,false,true,true,false
+10,11,4,Other,3,true,false,true,false,false,true,false,true,true,false,false,false,false,true,true,false,true,true,false,true
+10,20,5,Computer Science & Information Technology,3,false,false,false,true,false,false,false,true,true,false,true,true,false,true,true,false,false,true,true,true
+10,19,2,Computer Science & Information Technology,4,true,false,true,true,true,true,true,true,true,true,true,false,false,false,false,false,false,false,false,false
+11,24,1,None of the above,3,true,true,true,true,false,false,false,true,false,false,true,true,false,false,false,true,false,true,true,true
+11,23,7,"Manufacturing, Logistics, & Trades",4,true,false,true,true,true,false,false,false,false,false,true,true,false,true,false,true,true,true,true,false
+6,19,7,"Hospitality, Retail, & Customer Service",4,true,false,true,true,false,false,false,false,true,false,true,false,false,false,true,false,false,false,false,false
+13,51,2,Healthcare & Medicine,3,false,true,true,true,true,true,false,true,true,false,true,false,true,false,true,false,true,true,false,true
+7,66,4,Computer Science & Information Technology,4,true,false,true,false,true,false,false,false,false,false,true,true,false,false,false,false,true,true,false,false
+11,18,2,Engineering & Architecture,3,true,true,true,true,true,false,false,true,false,false,true,false,false,false,false,false,true,true,true,true
+11,21,4,"Business, Finance, & Management",5,true,false,false,false,false,true,false,true,false,true,true,true,false,false,true,true,true,true,true,false
+9,21,4,Other,2,false,false,true,false,false,false,true,false,false,false,true,true,false,false,true,true,true,true,true,false
+9,21,2,Healthcare & Medicine,3,false,false,true,true,true,false,false,true,true,false,true,true,false,false,true,false,true,false,false,false
+6,25,1,Healthcare & Medicine,4,false,false,false,false,true,false,true,false,false,false,true,true,false,false,false,true,true,false,false,false
+10,20,2,Computer Science & Information Technology,5,true,true,true,true,false,false,false,true,true,false,true,false,false,false,true,false,true,false,true,false
+8,49,8,"Manufacturing, Logistics, & Trades",4,true,false,false,true,false,true,true,false,false,false,true,false,false,false,true,false,true,false,false,true
+9,16,2,Education & Training,4,true,false,true,true,true,true,false,true,true,false,false,false,true,false,true,false,false,false,false,false
+10,19,2,Engineering & Architecture,2,true,true,true,false,false,false,false,true,true,false,true,true,true,false,false,false,true,false,false,true
+13,22,5,Computer Science & Information Technology,5,true,true,true,true,false,true,false,false,false,false,true,true,false,false,true,true,true,true,true,true
+9,21,4,Healthcare & Medicine,5,true,false,true,true,false,true,false,false,false,false,false,true,false,false,false,true,true,true,true,false
+8,21,2,Other,4,false,false,false,false,false,false,true,false,true,false,true,false,false,true,false,true,true,true,false,true
+8,21,7,Other,4,true,false,true,false,false,false,true,false,false,true,false,false,false,false,true,false,true,true,true,false
+10,21,7,Engineering & Architecture,3,false,false,true,true,false,false,true,false,false,false,true,true,true,false,false,true,false,true,true,true
+8,23,5,Social Sciences & Community Services,4,false,false,true,true,false,false,true,false,false,false,true,true,false,false,true,false,true,true,false,false
+8,15,5,None of the above,3,true,false,false,true,true,false,false,false,false,false,true,true,false,false,true,false,true,false,true,false
+9,22,8,Engineering & Architecture,3,true,false,true,false,true,false,false,false,false,false,false,true,false,false,true,false,true,true,true,true
+11,47,2,"Hospitality, Retail, & Customer Service",4,true,false,true,false,false,true,false,true,true,false,true,false,false,false,true,true,true,false,true,true
+12,15,5,None of the above,4,true,false,true,true,false,true,true,true,false,false,true,true,false,false,true,false,true,true,false,true
+12,54,8,Social Sciences & Community Services,3,true,false,false,true,true,true,false,false,false,true,true,true,true,false,true,true,true,true,false,false
+8,21,5,Natural & Physical Sciences,4,true,false,true,false,false,true,false,false,true,false,true,false,false,false,false,true,false,true,true,false
+7,55,8,Computer Science & Information Technology,2,false,false,false,false,true,true,false,true,false,true,false,true,false,false,false,false,true,false,false,true
+11,20,5,Engineering & Architecture,3,true,false,true,true,false,true,true,false,false,false,true,false,false,false,true,true,true,false,true,true
