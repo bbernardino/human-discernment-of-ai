@@ -1,7 +1,7 @@
 import pandas as pd
 import image_classifications as ic
 
-all = pd.read_csv("data/cleaned_data.csv")
+all = pd.read_csv("../data/cleaned_data.csv")
 
 totals = {}
 for category, image in ic.categories.items():
