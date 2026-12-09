@@ -1,9 +1,14 @@
 import pandas as pd
+from pathlib import Path
 
-data = pd.read_csv("../data/cleaned_data.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
+data = pd.read_csv(BASE_DIR / "data" / "cleaned_data.csv")
 
 box = data.plot.box(column="score", by="confidence_level")["score"]
-box.set_title("score vs confidence level")
-box.set_xlabel("confidence level")
-box.set_ylabel("score")
-box.figure.savefig("score_vs_confidence.png")
+box.set_title("Score vs Confidence Level")
+box.set_xlabel("Confidence Level")
+box.set_ylabel("Score")
+box.set_ylim(0, 20)
+box.set_yticks(range(0, 21, 2))
+
+box.figure.savefig(BASE_DIR / "images" / "score_vs_confidence.png")
