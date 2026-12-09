@@ -1,14 +1,18 @@
 import pandas as pd
 import image_classifications as ic
+from pathlib import Path
 
-all = pd.read_csv("../data/cleaned_data.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
+data = pd.read_csv(BASE_DIR / "data" / "cleaned_data.csv")
 
-totals = {}
+accuracy = {}
 for category, image in ic.categories.items():
-    totals[category] = (all[image] == True).sum().sum()
+    accuracy[category] = (data[image] == True).sum().sum() / data[image].size * 100
 
-bar = pd.Series(totals).sort_values(ascending=True).plot.bar(rot=18)
-bar.set_title("total correct for given categories")
-bar.set_ylabel("# correct")
-bar.set_xlabel("category")
-bar.figure.savefig("category_scores.png", bbox_inches="tight")
+bar = pd.Series(accuracy).sort_values(ascending=True).plot.bar(rot=18)
+bar.set_title("Category Accuracy Distribution")
+bar.set_ylabel("% Accuracy")
+bar.set_xlabel("Category")
+bar.set_ylim(0, 100)
+
+bar.figure.savefig(BASE_DIR / "images" / "category_scores.png", bbox_inches="tight")

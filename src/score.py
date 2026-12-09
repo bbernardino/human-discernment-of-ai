@@ -1,15 +1,18 @@
 import pandas as pd
+from pathlib import Path
 
-all = pd.read_csv("../data/cleaned_data.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-scores = all["score"]
+data = pd.read_csv(BASE_DIR / "data" / "cleaned_data.csv")
+
+scores = data["score"]
 bar = scores.value_counts().reindex(range(21), fill_value=0).plot.bar()
-bar.set_title("score distribution")
-bar.set_xlabel("score")
-bar.set_ylabel("# of results")
+bar.set_title("Score Distribution")
+bar.set_xlabel("Score")
+bar.set_ylabel("# of Results")
 bar.axvline(scores.mean(), color="red", label="mean")
 bar.axvline(scores.median(), color="black", label="median")
-bar.set_xlim(scores.min() - 0.5, scores.max() + 0.5)
+bar.set_xlim(0, 20)
 bar.legend()
 
-bar.figure.savefig("../images/scores.png")
+bar.figure.savefig(BASE_DIR / "images" / "scores.png")
